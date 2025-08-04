@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social-Book</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/4279e10283.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav>
+        <div class="nav-left">
+            <a href="index.html">
+            <img src="images/logo.png" class="logo" alt="Social-Book Logo">
+            </a>
+            <ul>
+                <li><img src="images/notification.png" alt="Notification Icon"></li>
+                <li><img src="images/inbox.png" alt="Inbox Icon"></li>
+                <li><img src="images/video.png" alt="Video Icon"></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <div class="search-box">
+                <img src="images/search.png" alt="Search Icon">
+                <input type="text" placeholder="search">
+            </div>
+            <div class="nav-user-icon online" onclick="settingsMenuToggle()">
+                <img src="images/profile-pic.png" alt="User Profile Picture">
+            </div>
+        </div>
+
+<!-------------   settings-menu   ------------------>
+        <div class="settings-menu">
+
+            <div id="dark-btn">
+                <span></span>
+            </div>
+
+            <div class="settings-menu-inner">
+               <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Nicholson</p>
+                        <a href="profile.html">See your profile</a>
+                    </div>
+                </div>
+
+                <hr>
+            <div class="user-profile">
+                    <img src="images/feedback.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Give Feedback</p>
+                        <a href="#">Help us to improve the new design</a>
+                    </div> 
+            </div>
+            <hr>
+
+            <div class="settings-links">
+                <img src="images/setting.png" class="settings-icons">
+                <a href="#">Setting & Privacy <img src="images/arrow.png" width="10px"></a>
+            </div>
+            <div class="settings-links">
+                <img src="images/help.png" class="settings-icons">
+                <a href="#">Help & Support <img src="images/arrow.png" width="10px"></a>
+            </div>
+
+            <div class="settings-links">
+                <img src="images/display.png" class="settings-icons">
+                <a href="#">Display & Accessbility <img src="images/arrow.png" width="10px"></a>
+            </div>
+
+            <div class="settings-links">
+                <img src="images/logout.png" class="settings-icons">
+                <a href="#">Logout <img src="images/arrow.png" width="10px"></a>
+            </div>
+
+
+        </div>
+            
+    </div>
+
+
+    </nav>
+    <div class="container">
+
+        <!-- left-sidebar -->
+        <div class="left-sidebar">
+            <div class="imp-links">
+                <a href="#"><img src="images/news.png" alt="News Icon"> Latest News</a>
+                <a href="#"><img src="images/friends.png" alt="Friends Icon"> Friends</a>
+                <a href="#"><img src="images/group.png" alt="Group Icon"> Group</a>
+                <a href="#"><img src="images/marketplace.png" alt="Marketplace Icon"> Marketplace</a>
+                <a href="#"><img src="images/watch.png" alt="Watch Icon"> Watch</a>
+                <a href="#">See More</a>
+            </div>
+            <div class="shortcut-links">
+                <p>Your Shortcuts</p>
+                <a href="#"><img src="images/shortcut-1.png" alt="Web Developer Icon"> Web Developer</a>
+                <a href="#"><img src="images/shortcut-2.png" alt="Web Design Course Icon"> Web Design Course</a>
+                <a href="#"><img src="images/shortcut-3.png" alt="Full Stack Development Icon"> Full stack Development</a>
+                <a href="#"><img src="images/shortcut-4.png" alt="Website Experts Icon"> Website Experts</a>
+            </div>
+        </div>
+
+        <!-- main content -->
+        <div class="main-content">
+            <div class="story-gallery">
+                <div class="story story1">
+                    <img src="images/upload.png" alt="Upload Story Icon">
+                    <p>Post story</p>
+                </div>
+                <div class="story story2">
+                    <img src="images/member-1.png" alt="Alina Profile">
+                    <p>Alina</p>
+                </div>
+                <div class="story story3">
+                    <img src="images/member-2.png" alt="Jackson Profile">
+                    <p>Jackson</p>
+                </div>
+                <div class="story story4">
+                    <img src="images/member-3.png" alt="Marina Profile">
+                    <p>Marina</p>
+                </div>
+                <div class="story story5">
+                    <img src="images/member-4.png" alt="Jack Profile">
+                    <p>Jack</p>
+                </div>
+            </div>
+            <div class="write-post-container">
+                <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <small>Public <i class="fa-solid fa-caret-down"></i></small>
+                    </div>
+                </div>
+                <div class="post-input-container">
+                    <textarea rows="3" placeholder="What's on your mind, Jack?"></textarea>
+                    <div class="add-post-links">
+                        <a href="#"><img src="images/live-video.png" alt="Live Video Icon"> Live Video</a>
+                        <a href="#"><img src="images/photo.png" alt="Photo/Video Icon"> Photo/Video</a>
+                        <a href="#"><img src="images/feeling.png" alt="Feeling/Activity Icon"> Feeling/Activity</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="post-container">
+                <div class="post-row">
+                    <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <span>June 24 2021, 13:40 pm</span>
+                    </div>
+                    </div>
+                    <a href="#"><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                
+                <p class="post-text">Subscribe <span>@Easy Tutorials</span> YouTube channel to watch
+                    more videos on website development and UI design.
+                    <a href="#">#EasyTutorials</a> <a href="#">#YouTube Channel</a></p>
+                <img src="images/feed-image-1.png" class="post-img" alt="Post Image">
+
+                <div class="post-row">
+                    <div class="activity-icons">
+                        <div><img src="images/like-blue.png" alt="Like Icon"> 120</div>
+                        <div><img src="images/comments.png" alt="Comments Icon"> 45</div>
+                        <div><img src="images/share.png" alt="Share Icon"> 20</div>
+                    </div>
+                    <div class="post-profile-icon">
+                        <img src="images/profile-pic.png"> <i class="fa-solid fa-caret-down"></i> 
+                    </div>
+                </div>
+            </div>
+
+            <div class="post-container">
+                <div class="post-row">
+                    <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <span>June 24 2021, 13:40 pm</span>
+                    </div>
+                    </div>
+                    <a href="#"><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                
+                <p class="post-text">Subscribe <span>@Easy Tutorials</span> YouTube channel to watch
+                    more videos on website development and UI design.
+                    <a href="#">#EasyTutorials</a> <a href="#">#YouTube Channel</a></p>
+                <img src="images/feed-image-2.png" class="post-img" alt="Post Image">
+
+                <div class="post-row">
+                    <div class="activity-icons">
+                        <div><img src="images/like.png" alt="Like Icon"> 109</div>
+                        <div><img src="images/comments.png" alt="Comments Icon"> 35</div>
+                        <div><img src="images/share.png" alt="Share Icon"> 25</div>
+                    </div>
+                    <div class="post-profile-icon">
+                        <img src="images/profile-pic.png"> <i class="fa-solid fa-caret-down"></i> 
+                    </div>
+                </div>
+            </div>
+
+            <div class="post-container">
+                <div class="post-row">
+                    <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <span>June 24 2021, 13:40 pm</span>
+                    </div>
+                    </div>
+                    <a href="#"><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                
+                <p class="post-text">Subscribe <span>@Easy Tutorials</span> YouTube channel to watch
+                    more videos on website development and UI design.
+                    <a href="#">#EasyTutorials</a> <a href="#">#YouTube Channel</a></p>
+                <img src="images/feed-image-3.png" class="post-img" alt="Post Image">
+
+                <div class="post-row">
+                    <div class="activity-icons">
+                        <div><img src="images/like-blue.png" alt="Like Icon"> 120</div>
+                        <div><img src="images/comments.png" alt="Comments Icon"> 45</div>
+                        <div><img src="images/share.png" alt="Share Icon"> 20</div>
+                    </div>
+                    <div class="post-profile-icon">
+                        <img src="images/profile-pic.png"> <i class="fa-solid fa-caret-down"></i> 
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="post-container">
+                <div class="post-row">
+                    <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <span>June 24 2021, 13:40 pm</span>
+                    </div>
+                    </div>
+                    <a href="#"><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                
+                <p class="post-text">Subscribe <span>@Easy Tutorials</span> YouTube channel to watch
+                    more videos on website development and UI design.
+                    <a href="#">#EasyTutorials</a> <a href="#">#YouTube Channel</a></p>
+                <img src="images/feed-image-4.png" class="post-img" alt="Post Image">
+
+                <div class="post-row">
+                    <div class="activity-icons">
+                        <div><img src="images/like-blue.png" alt="Like Icon"> 120</div>
+                        <div><img src="images/comments.png" alt="Comments Icon"> 45</div>
+                        <div><img src="images/share.png" alt="Share Icon"> 20</div>
+                    </div>
+                    <div class="post-profile-icon">
+                        <img src="images/profile-pic.png"> <i class="fa-solid fa-caret-down"></i> 
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="post-container">
+                <div class="post-row">
+                    <div class="user-profile">
+                    <img src="images/profile-pic.png" alt="Jack Daniel Profile">
+                    <div>
+                        <p>Jack Daniel</p>
+                        <span>June 24 2021, 13:40 pm</span>
+                    </div>
+                    </div>
+                    <a href="#"><i class="fas fa-ellipsis-v"></i></a>
+                </div>
+                
+                <p class="post-text">Subscribe <span>@Easy Tutorials</span> YouTube channel to watch
+                    more videos on website development and UI design.
+                    <a href="#">#EasyTutorials</a> <a href="#">#YouTube Channel</a></p>
+                <img src="images/feed-image-5.png" class="post-img" alt="Post Image">
+
+                <div class="post-row">
+                    <div class="activity-icons">
+                        <div><img src="images/like-blue.png" alt="Like Icon"> 120</div>
+                        <div><img src="images/comments.png" alt="Comments Icon"> 45</div>
+                        <div><img src="images/share.png" alt="Share Icon"> 20</div>
+                    </div>
+                    <div class="post-profile-icon">
+                        <img src="images/profile-pic.png"> <i class="fa-solid fa-caret-down"></i> 
+                    </div>
+                </div>
+            </div>
+
+
+            <button type="button" class="load-more-btn">Load More</button>
+
+        </div>
+
+        <!-- right-sidebar -->
+        <div class="right-sidebar">
+            <div class="sidebar-title">
+                <h4>Events</h4>
+                <a href="#">See All</a>
+            </div>
+            <div class="event">
+                <div class="left-event">
+                    <h3>18</h3>
+                    <span>March</span>
+                </div>
+                <div class="right-event">
+                    <h4>Social Media</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> Varanasi Tech Park</p>
+                    <a href="#">More Info</a>
+                </div>
+            </div>
+            <div class="event">
+                <div class="left-event">
+                    <h3>10</h3>
+                    <span>June</span>
+                </div>
+                <div class="right-event">
+                    <h4>Mobile Marketing</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> Varanasi Tech Park</p>
+                    <a href="#">More Info</a>
+                </div>
+            </div>
+            <div class="sidebar-title">
+                <h4>Advertisement</h4>
+                <a href="#">Close</a>
+            </div>
+            <img src="images/advertisement.png" class="sidebar-ads" alt="Advertisement">
+            <div class="sidebar-title">
+                <h4>Conversation</h4>
+                <a href="#">Hide Chat</a>
+            </div>
+            <div class="online-list">
+                <div class="online">
+                    <img src="images/member-1.png" alt="Alina Profile">
+                </div>
+                <p>Alina</p>
+            </div>
+            <div class="online-list">
+                <div class="online">
+                    <img src="images/member-2.png" alt="Jackson Profile">
+                </div>
+                <p>Jackson</p>
+            </div>
+            <div class="online-list">
+                <div class="online">
+                    <img src="images/member-3.png" alt="Marina Profile">
+                </div>
+                <p>Marina</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Copyright 2021 - Easy Tutorials YouTube Channel</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
